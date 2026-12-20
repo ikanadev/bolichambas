@@ -8,9 +8,6 @@ importers:
 
   .:
     dependencies:
-      '@rajesh896/broprint.js':
-        specifier: ^2.2.0
-        version: 2.2.0
       solid-js:
         specifier: ^1.9.10
         version: 1.9.10
@@ -294,10 +291,6 @@ packages:
 
   '@jridgewell/trace-mapping@0.3.31':
     resolution: {integrity: sha512-zzNR+SdQSDJzc8joaeP8QQoCQr8NuYx2dIIytl1QeBEZHJ9uW6hebsrYgbz8hJwUQao3TWCMtmfV8Nu1twOLAw==}
-
-  '@rajesh896/broprint.js@2.2.0':
-    resolution: {integrity: sha512-97TSrJLnSml7U+cUStH6FYcUs/sB1lnG8C7VkZ0ABAEnCZ41LtSFTruPSmOJQtuXhnK2aBU3BFcWiLVmKw9xHA==}
-    hasBin: true
 
   '@rollup/rollup-android-arm-eabi@4.53.3':
     resolution: {integrity: sha512-mRSi+4cBjrRLoaal2PnqH82Wqyb+d3HsPUN/W+WslCXsZsyHa9ZeQQX/pQsZaVIWDkPcpV6jJ+3KLbTbgnwv8w==}
@@ -1073,8 +1066,6 @@ snapshots:
     dependencies:
       '@jridgewell/resolve-uri': 3.1.2
       '@jridgewell/sourcemap-codec': 1.5.5
-
-  '@rajesh896/broprint.js@2.2.0': {}
 
   '@rollup/rollup-android-arm-eabi@4.53.3':
     optional: true

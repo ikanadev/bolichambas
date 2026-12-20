@@ -9,7 +9,6 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@rajesh896/broprint.js": "^2.2.0",
     "solid-js": "^1.9.10"
   },
   "devDependencies": {
